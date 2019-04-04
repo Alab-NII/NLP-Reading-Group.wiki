@@ -1,5 +1,6 @@
 ## Presentation Schedule:
-TBA
+Date | Presenter | Topic
+-----|-----------|------
 
 ## Regular Meeting:
 We will announce the schedule soon.
