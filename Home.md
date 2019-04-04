@@ -1,6 +1,6 @@
 ## Presentation Schedule:
-Date | Presenter | Topic
------|-----------|------
+Date | Presenter | Topic | Slide 
+-----|-----------|-------|------
 
 ## Regular Meeting:
 We will announce the schedule soon.
