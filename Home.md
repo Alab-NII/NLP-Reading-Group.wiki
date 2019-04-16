@@ -2,8 +2,15 @@
 Date | Presenter | Topic | Slide 
 -----|-----------|-------|------
 
+## First Meeting:
+Date: Friday, April 19th, 2019
+Time: 11:00AM ~ 12:00PM
+Venue: Room 1716
+
 ## Regular Meeting:
-We will announce the schedule soon.
+Date: Friday, April 19th, 2019
+Time: 11:00AM ~ 12:00PM
+Venue: Room 1716 (Temporary)
 
 ## Suggested Reading:
 **Speech and Language Processing** (3rd ed. draft)   
