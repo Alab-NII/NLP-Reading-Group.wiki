@@ -3,8 +3,8 @@
 |------------|-----------------|-------------|-------------|
 |Apr 26|Joniak|Language Modeling with N-Grams||
 |May 17| Frieder |Naive Bayes Classification and Sentiment||
-|May 24| Thuan | 6. Vector Semantics||
-|| Naoto | 7. Neural Nets and Neural Language Models||
+|May 24| Thuan |Vector Semantics||
+|Jun 07| Naoto |Neural Nets and Neural Language Models||
 || Sakamoto | 8. Part-of-Speech Tagging||
 || Yamazaki | 9. Sequence Processing with Recurrent Networks||
 || Vitou | 10. Formal Grammars of English||
